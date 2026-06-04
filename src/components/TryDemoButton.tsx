@@ -43,6 +43,20 @@ export default function TryDemoButton() {
       onClick={handleDemoLogin}
       disabled={loading}
       className="btn-demo"
+      style={{
+        display: "block",
+        width: "100%",
+        padding: "12px 24px",
+        marginTop: "16px",
+        background: "#f9fafb",
+        color: "#374151",
+        border: "2px solid #d1d5db",
+        borderRadius: "6px",
+        fontSize: "14px",
+        fontWeight: 500,
+        cursor: loading ? "not-allowed" : "pointer",
+        opacity: loading ? 0.5 : 1,
+      }}
     >
       {loading ? "Loading Demo..." : "\uD83D\uDE80 Try Demo"}
     </button>

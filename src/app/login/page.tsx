@@ -87,13 +87,9 @@ function LoginForm() {
           No account? <Link href="/register">Create one</Link>
         </p>
 
-        <div className="demo-divider">
-          <span>or</span>
-        </div>
-
-        <div className="demo-section">
+        <div style={{ marginTop: "24px", paddingTop: "24px", borderTop: "1px solid #e5e7eb", textAlign: "center" }}>
           <TryDemoButton />
-          <p className="demo-note">
+          <p style={{ marginTop: "8px", fontSize: "12px", color: "#9ca3af" }}>
             Recruiters can instantly explore the platform using Demo Mode.
           </p>
         </div>
