@@ -7,7 +7,7 @@ const connectionString = process.env.DATABASE_URL!;
 function createPrismaClient(): PrismaClient {
   const pool = new pg.Pool({ connectionString });
   const adapter = new PrismaPg(pool);
-  return new PrismaClient({ adapter });
+  return new PrismaClient({ adapter: adapter as never });
 }
 
 const globalForPrisma = globalThis as unknown as {

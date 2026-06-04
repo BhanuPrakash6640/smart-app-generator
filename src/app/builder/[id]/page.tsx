@@ -13,6 +13,7 @@ import {
   getGeneratedTables,
   inferBusinessDomain,
 } from "@/lib/schema-insights";
+import type { Record as RecordModel } from "@prisma/client";
 
 export default async function ProjectBuilder(props: {
   params: Promise<{ id: string }>;
@@ -76,10 +77,10 @@ export default async function ProjectBuilder(props: {
     }
   }
 
-  const recordListItems = project.records.map((record) => {
-    let parsedData = {};
+  const recordListItems = project.records.map((record: RecordModel) => {
+    let parsedData: Record<string, unknown> = {};
     if (typeof record.data === "object" && record.data !== null) {
-      parsedData = record.data;
+      parsedData = record.data as Record<string, unknown>;
     }
     return {
       id: record.id,
