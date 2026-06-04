@@ -20,9 +20,6 @@ export default function Home() {
         </div>
         <div style={{ marginTop: "24px" }}>
           <TryDemoButton />
-          <p style={{ marginTop: "12px", fontSize: "13px", color: "#9ca3af" }}>
-            Recruiters can instantly explore the platform using Demo Mode.
-          </p>
         </div>
       </section>
     </main>
