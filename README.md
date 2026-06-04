@@ -4,7 +4,7 @@ An AI-powered low-code platform that generates database schemas, forms, and reco
 
 ## Live Demo
 
-Application: https://smart-app-generator-9yy2ks6xr-bhanuprakash6640s-projects.vercel.app/
+Application:https://smart-app-generator.vercel.app/
 
 ## Overview
 
