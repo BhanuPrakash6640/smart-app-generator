@@ -1,43 +1,161 @@
-# AI App Generator
+# Smart App Generator
 
-Generate full-stack applications from natural language prompts on the fly using Google's Gemini AI. This project utilizes dynamic form and table rendering governed explicitly through AI-provisioned JSON Schemas against a strict relational authorization perimeter.
+An AI-powered low-code platform that generates database schemas, forms, and record management interfaces from natural language descriptions.
 
-## Architecture Overview
+## Live Demo
 
-- **Core Stack**: Next.js 15 App Router, React 19, TypeScript.
-- **Authentication**: NextAuth.js mapping credentials securely to Postgres overriding standard JWT bounds via BCrypt hashes natively.
-- **Database Layer**: PostgreSQL strictly driven through Prisma capturing 3 primary tables: `User`, `Project`, and `Record`. Record objects handle JSON data-blocks independently mapped from active project schema attributes. 
-- **AI Integration**: `@google/generative-ai` interacting securely overriding natural NLP language properties locally by enforcing exact structural mapping representations mapped later. 
-- **Dynamic Renderers**:
-  - `DynamicForm.tsx`: Infers rigid `zod` constraints matching JSON-emitted definitions intercepting forms via `react-hook-form` and writing valid raw states directly into tracking tables.
-  - `DynamicTable.tsx`: Display dynamically mapped `Record.data` tables allowing comprehensive variable fuzzy string matching against cross-variable bi-directional sorts gracefully handling boolean flags, timestamps, empty-states with structural multi-page sizing boundaries.
+Application: https://smart-app-generator-9yy2ks6xr-bhanuprakash6640s-projects.vercel.app/
 
-## Setup Instructions
+## Overview
 
-1. **Install Dependencies**
-   ```bash
-   npm install
-   ```
+Smart App Generator enables users to describe an application in plain English and automatically generates:
 
-2. **Environment Configuration**
-   Ensure your `.env` contains the keys necessary:
-   ```env
-   DATABASE_URL="postgresql://user:password@hostname:5432/dbname"
-   NEXTAUTH_SECRET="your-secure-random-phrase"
-   NEXTAUTH_URL="http://localhost:3000"
-   GEMINI_API_KEY="your-google-ai-api-key"
-   ```
+* Structured database schemas
+* Dynamic forms
+* Data tables
+* Record management interfaces
+* CRUD operations
+* Project dashboards
 
-3. **Database Initialization**
-   Apply the Prisma schema to your actual PostgreSQL database to initialize bindings:
-   ```bash
-   npx prisma generate
-   npx prisma db push
-   ```
-   *(Optionally use `npx prisma migrate dev` if you prefer tracked migration histories)*
+The goal is to reduce development time by transforming business requirements into functional application structures.
 
-4. **Launch Application**
-   ```bash
-   npm run dev
-   ```
-   Navigate to [http://localhost:3000/login](http://localhost:3000/login), register your root account securely, and securely begin building your projects directly through the Dashboard hub interacting securely bridging AI parameters down to visual forms logically mapping to active memory blocks instantly.
+## Features
+
+### Authentication
+
+* User registration and login
+* Protected routes
+* Session-based authentication with NextAuth
+
+### AI-Powered Schema Generation
+
+* Converts natural language descriptions into structured application schemas
+* Automatically generates entities, fields, and relationships
+* Supports rapid prototyping of business applications
+
+### Dynamic Form Builder
+
+* Auto-generated forms based on schema definitions
+* Field validation
+* Record creation and updates
+
+### Record Management
+
+* Create, read, update, and delete records
+* Dynamic table rendering
+* Search and filtering capabilities
+
+### Dashboard
+
+* Project overview
+* Record statistics
+* Form and table summaries
+
+## Tech Stack
+
+### Frontend
+
+* Next.js 15
+* React
+* TypeScript
+* Tailwind CSS
+
+### Backend
+
+* Next.js API Routes
+* NextAuth
+* Prisma ORM
+
+### Database
+
+* PostgreSQL
+
+### AI Integration
+
+* Google Gemini API
+
+### Deployment
+
+* Vercel
+
+## Architecture
+
+User → Next.js Frontend → API Routes → Prisma ORM → PostgreSQL
+
+AI Generation Flow:
+
+User Prompt → Gemini API → Schema Generator → Dynamic Forms & Tables
+
+## Project Structure
+
+src/
+├── app/
+│ ├── api/
+│ ├── dashboard/
+│ ├── builder/
+│ ├── login/
+│ └── register/
+├── components/
+├── lib/
+└── types/
+
+prisma/
+├── schema.prisma
+└── migrations/
+
+## Setup
+
+Clone the repository:
+
+git clone https://github.com/BhanuPrakash6640/smart-app-generator.git
+
+Install dependencies:
+
+npm install
+
+Configure environment variables:
+
+DATABASE_URL=
+NEXTAUTH_SECRET=
+NEXTAUTH_URL=
+GEMINI_API_KEY=
+
+Run development server:
+
+npm run dev
+
+Build for production:
+
+npm run build
+
+## Key Technical Challenges Solved
+
+* Dynamic schema generation from natural language input
+* Runtime form rendering based on generated schemas
+* Generic record management system
+* Prisma database integration
+* Authentication and protected routing
+* Production deployment on Vercel
+
+## Future Improvements
+
+* Multi-tenant workspaces
+* Drag-and-drop form editor
+* Role-based access control
+* Export to SQL and JSON
+* Advanced schema relationship support
+* Application templates
+
+## Author
+
+Bhanu Prakash
+
+Built as part of a software engineering and full-stack development assessment demonstrating:
+
+* Full-stack application development
+* TypeScript proficiency
+* Database design
+* API development
+* Authentication implementation
+* AI integration
+* Cloud deployment
