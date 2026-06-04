@@ -1,4 +1,5 @@
 import Link from "next/link";
+import TryDemoButton from "@/components/TryDemoButton";
 
 export default function Home() {
   return (
@@ -16,7 +17,11 @@ export default function Home() {
           <Link href="/login" className="btn-secondary">
             Sign In
           </Link>
+          <TryDemoButton />
         </div>
+        <p className="demo-note">
+          Recruiters can instantly explore the platform using Demo Mode.
+        </p>
       </section>
     </main>
   );

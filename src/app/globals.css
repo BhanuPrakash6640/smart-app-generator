@@ -1367,6 +1367,76 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 0.875rem;
 }
 
+/* ─── Demo Mode ─── */
+
+.btn-demo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem var(--space-6);
+  background: var(--surface-primary);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  font-weight: 500;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: background var(--transition-fast), border-color var(--transition-fast);
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.btn-demo:hover:not(:disabled) {
+  background: var(--surface-tertiary);
+  border-color: var(--text-placeholder);
+}
+
+.btn-demo:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.demo-note {
+  margin-top: var(--space-5);
+  font-size: 0.75rem;
+  color: var(--text-placeholder);
+  line-height: 1.5;
+}
+
+.demo-divider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: var(--space-5) 0;
+  color: var(--text-placeholder);
+  font-size: 0.75rem;
+}
+
+.demo-divider::before,
+.demo-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border-default);
+}
+
+.demo-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.demo-section .btn-demo {
+  width: 100%;
+  padding: 0.5625rem var(--space-4);
+}
+
+.demo-section .demo-note {
+  margin-top: 0;
+}
+
 /* ─── Responsive ─── */
 
 @media (max-width: 1024px) {

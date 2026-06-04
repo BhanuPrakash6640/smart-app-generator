@@ -4,6 +4,7 @@ import { signIn } from "next-auth/react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { FormEvent, useState, Suspense } from "react";
 import Link from "next/link";
+import TryDemoButton from "@/components/TryDemoButton";
 
 function LoginForm() {
   const router = useRouter();
@@ -85,6 +86,17 @@ function LoginForm() {
         <p className="auth-footer">
           No account? <Link href="/register">Create one</Link>
         </p>
+
+        <div className="demo-divider">
+          <span>or</span>
+        </div>
+
+        <div className="demo-section">
+          <TryDemoButton />
+          <p className="demo-note">
+            Recruiters can instantly explore the platform using Demo Mode.
+          </p>
+        </div>
       </div>
     </div>
   );
